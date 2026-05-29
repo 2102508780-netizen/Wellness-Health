@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wellness Health</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    color: #333;
+}
+
+nav {
+    background-color: #006d77;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    position:sticky;
+    top:0;
+}
+
+nav a {
+    color: white;
+    
+    margin: 10px 15px;
+    font-weight: bold;
+}
+
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+h1 {
+    color: #006d77;
+    margin-bottom: 15px;
+}
+
+p {
+    max-width: 850px;
+    margin: auto;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.hero {
+    background-color: #83c5be;
+    color: white;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    color: white;
+    font-size: 40px;
+}
+
+.hero button {
+    margin-top: 20px;
+}
+
+button {
+    background-color: #006d77;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #004f55;
+}
+
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.card {
+    background: white;
+    width: 280px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.card h3 {
+    margin-bottom: 8px;
+    color: #006d77;
+}
+
+.steps {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.step {
+    background: white;
+    width: 250px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+
+footer {
+    background-color: #006d77;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+@media (min-width: 1024px) {
+    nav {
+        justify-content: center;
+    }
+
+    section {
+        padding: 80px 60px;
+    }
+
+    .hero {
+        padding: 140px 60px;
+    }
+
+    .hero h1 {
+        font-size: 44px;
+    }
+
+    .cards {
+        gap: 30px;
+    }
+}
+
+
+@media (max-width: 1023px) {
+    nav {
+        justify-content: space-around;
+    }
+
+    section {
+        padding: 60px 30px;
+    }
+
+    .hero {
+        padding: 100px 30px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .card {
+        width: 45%;
+    }
+
+    .step {
+        width: 45%;
+    }
+}
+
+@media (max-width: 767px) {
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav a {
+        margin: 8px 0;
+    }
+
+    section {
+        padding: 40px 15px;
+    }
+
+    .hero {
+        padding: 80px 15px;
+    }
+
+    .hero h1 {
+        font-size: 26px;
+    }
+
+    p {
+        font-size: 15px;
+    }
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .steps {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .step {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    button {
+        width: 100%;
+        max-width: 250px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#tests">Tests</a>
+    <a href="#explore">Explore Tests</a>
+    <a href="#how">How It Works</a>
+</nav>
+
+<section id="home" class="hero">
+    <h1>Your Health, Simplified</h1>
+    <p>
+        Easy at-home health tests designed to give you clear,
+        science-backed insights about your body.
+    </p>
+    <a href="#explore"><button>Explore Tests</button></a>
+</section>
+
+<section id="tests">
+    <h1>At-Home Health Tests</h1>
+    <p>
+        Skip the doctor's office. Our tests are delivered to your home,
+        easy to use, and reviewed by certified laboratories.
+    </p>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Doctor-Reviewed</h3>
+            <p>All results are reviewed by licensed professionals.</p>
+        </div>
+
+        <div class="card">
+            <h3>Fast Results</h3>
+            <p>Most results available within 5-7 days.</p>
+        </div>
+
+        <div class="card">
+            <h3>Private & Secure</h3>
+            <p>Your health data is encrypted and protected.</p>
+        </div>
+    </div>
+</section>
+
+<section id="explore">
+    <h1>Explore Our Tests</h1>
+    <p>Choose from a wide range of wellness and health tests.</p>
+
+    <div class="cards">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5">
+            <h3>Vitamin Test</h3>
+            <p>Check vitamin D, B12, and essential nutrients.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1600959907703-125ba1374a12">
+            <h3>Food Sensitivity Test</h3>
+            <p>Discover foods that may affect digestion.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1607619056574-7b8d3ee536b2">
+            <h3>Hormone Balance Test</h3>
+            <p>Understand stress, sleep, and metabolism.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1579154204601-01588f351e67">
+            <h3>Heart Health Test</h3>
+            <p>Monitor cholesterol and cardiovascular risk.</p>
+        </div>
+    </div>
+</section>
+
+<section id="how">
+    <h1>How It Works</h1>
+
+    <div class="steps">
+        <div class="step">
+            <h3>1. Choose a Test</h3>
+            <p>Select the test that fits your health goals.</p>
+        </div>
+
+        <div class="step">
+            <h3>2. Collect Sample</h3>
+            <p>Use the simple kit at home.</p>
+        </div>
+
+        <div class="step">
+            <h3>3. Get Results</h3>
+            <p>View secure results online.</p>
+        </div>
+    </div>
+</section>
+
+
+<footer>
+     2025 Wellness Health
+</footer>
+
+</body>
+</html>
